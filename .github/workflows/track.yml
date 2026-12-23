@@ -1,0 +1,27 @@
+name: Track AI market
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # every day at 05:17 UTC
+  workflow_dispatch: # adds a Run button
+  push:
+    paths: ["track.py", ".github/workflows/track.yml"]
+
+permissions:
+  contents: write
+
+concurrency: track
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 track.py
+      - name: Save the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data
+          git diff --cached --quiet || git commit -m "Record AI models and prices"
+          git push
