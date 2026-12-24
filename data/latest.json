@@ -35,9 +35,9 @@
   "output": 3.0
  },
  "amazon/ergo-1.0:batch": {
-  "input": 0.448,
+  "input": 0.485,
   "name": "Amazon Ergo (batch)",
-  "output": 1.357
+  "output": 1.466
  },
  "amazon/ergo-1.0:tee": {
   "input": 0.85,
@@ -370,14 +370,14 @@
   "output": 0.6468
  },
  "deepseek/deepseek-v4-pro": {
-  "input": 0.8882,
+  "input": 0.89,
   "name": "DeepSeek: DeepSeek V4 Pro 0423",
-  "output": 1.5082
+  "output": 1.5016
  },
  "deepseek/deepseek-v4-pro-0813": {
-  "input": 1.32,
+  "input": 0.66,
   "name": "DeepSeek: DeepSeek V4 Pro 0813",
-  "output": 3.96
+  "output": 1.98
  },
  "deepseek/deepseek-v4.1-flash": {
   "input": 0.13,
@@ -395,24 +395,24 @@
   "output": 0.149
  },
  "deepseek/deepseek-v4.1-flash-1017:tee": {
-  "input": 0.3,
+  "input": 0.21,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
-  "output": 1.2
+  "output": 1.1
  },
  "deepseek/deepseek-v4.1-flash-1214": {
-  "input": 0.3,
+  "input": 0.02,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-  "output": 1.2
+  "output": 0.1
  },
  "deepseek/deepseek-v4.1-flash-1214:batch": {
-  "input": 0.034,
+  "input": 0.032,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-  "output": 0.131
+  "output": 0.123
  },
  "deepseek/deepseek-v4.1-flash-1214:tee": {
-  "input": 0.55,
+  "input": 0.21,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
-  "output": 1.4
+  "output": 1.1
  },
  "deepseek/deepseek-v4.1-flash:batch": {
   "input": 0.05,
@@ -660,9 +660,9 @@
   "output": 0.16
  },
  "google/gemma-3-4b-it": {
-  "input": 0.04,
+  "input": 0.05,
   "name": "Google: Gemma 3 4B",
-  "output": 0.05
+  "output": 0.1
  },
  "google/gemma-4-26b-a4b-it": {
   "input": 0.075,
@@ -750,9 +750,9 @@
   "output": 0.15
  },
  "juice/juice-1": {
-  "input": 3.2,
+  "input": 4.0,
   "name": "MagicPath: Juice 1",
-  "output": 17.6
+  "output": 22.0
  },
  "kt/midm-k-3.0-pro": {
   "input": 0.2,
@@ -780,9 +780,9 @@
   "output": 0.72
  },
  "meta-llama/llama-3.1-8b-instruct": {
-  "input": 0.05,
+  "input": 0.02,
   "name": "Meta: Llama 3.1 8B Instruct",
-  "output": 0.08
+  "output": 0.04
  },
  "meta-llama/llama-3.2-3b-instruct": {
   "input": 0.05,
@@ -1020,9 +1020,9 @@
   "output": 15.9
  },
  "moonshotai/kimi-k3.1-pro": {
-  "input": 1.41,
+  "input": 0.3,
   "name": "MoonshotAI: Kimi K3.1 Pro",
-  "output": 7.087
+  "output": 8.0
  },
  "moonshotai/kimi-k3.1-pro:batch": {
   "input": 0.372,
@@ -1780,7 +1780,7 @@
   "output": 1.88
  },
  "qwen/qwen3.5-35b-a3b": {
-  "input": 0.15,
+  "input": 0.14,
   "name": "Qwen: Qwen3.5-35B-A3B",
   "output": 1.0
  },
@@ -1994,6 +1994,11 @@
   "name": "ScaleDown: Summarize",
   "output": 0.0
  },
+ "scaledown/toolcall-fast": {
+  "input": 0.04,
+  "name": "ScaleDown: Toolcall Fast",
+  "output": 0.0
+ },
  "scaledown/toolcall:free": {
   "input": 0.0,
   "name": "ScaleDown: Toolcall (free)",
@@ -2035,9 +2040,14 @@
   "output": 1.2505
  },
  "tencent/hy4-flash": {
-  "input": 0.07,
+  "input": 0.035,
   "name": "Tencent: Hy4 flash",
-  "output": 0.281
+  "output": 0.1405
+ },
+ "tencent/hy4.1-flash": {
+  "input": 0.035,
+  "name": "Tencent: Hy4.1 flash",
+  "output": 0.1405
  },
  "thedrummer/cydonia-24b-v4.1": {
   "input": 0.3,
@@ -2060,9 +2070,9 @@
   "output": 5.0
  },
  "thinkingmachines/inkling-2-mini": {
-  "input": 0.06,
+  "input": 0.0248,
   "name": "Thinking Machines: Inkling 2 Mini",
-  "output": 0.24
+  "output": 0.099
  },
  "thinkingmachines/inkling-2-mini:tee": {
   "input": 0.06,
@@ -2310,19 +2320,19 @@
   "output": 10.0
  },
  "~deepseek/deepseek-flash-latest": {
-  "input": 0.3,
+  "input": 0.02,
   "name": "DeepSeek: DeepSeek Flash Latest",
-  "output": 1.2
+  "output": 0.1
  },
  "~deepseek/deepseek-flash-latest:tee": {
-  "input": 0.55,
+  "input": 0.21,
   "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
-  "output": 1.4
+  "output": 1.1
  },
  "~deepseek/deepseek-pro-latest": {
-  "input": 1.32,
+  "input": 0.66,
   "name": "DeepSeek: DeepSeek Pro Latest",
-  "output": 3.96
+  "output": 1.98
  },
  "~deepseek/deepseek-v4-flash-latest": {
   "input": 0.06,
@@ -2365,9 +2375,9 @@
   "output": 9.5
  },
  "~moonshotai/kimi-pro-latest": {
-  "input": 1.41,
+  "input": 0.3,
   "name": "MoonshotAI: Kimi Pro Latest",
-  "output": 7.087
+  "output": 8.0
  },
  "~moonshotai/kimi-pro-latest:tee": {
   "input": 4.0,

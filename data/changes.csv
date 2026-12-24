@@ -1,1 +1,38 @@
 date,change,model,before,after
+2026-12-24,added,scaledown/toolcall-fast,,
+2026-12-24,added,tencent/hy4.1-flash,,
+2026-12-24,input price,amazon/ergo-1.0:batch,0.448,0.485
+2026-12-24,output price,amazon/ergo-1.0:batch,1.357,1.466
+2026-12-24,input price,deepseek/deepseek-v4-pro,0.8882,0.89
+2026-12-24,output price,deepseek/deepseek-v4-pro,1.5082,1.5016
+2026-12-24,input price,deepseek/deepseek-v4-pro-0813,1.32,0.66
+2026-12-24,output price,deepseek/deepseek-v4-pro-0813,3.96,1.98
+2026-12-24,input price,deepseek/deepseek-v4.1-flash-1017:tee,0.3,0.21
+2026-12-24,output price,deepseek/deepseek-v4.1-flash-1017:tee,1.2,1.1
+2026-12-24,input price,deepseek/deepseek-v4.1-flash-1214,0.3,0.02
+2026-12-24,output price,deepseek/deepseek-v4.1-flash-1214,1.2,0.1
+2026-12-24,input price,deepseek/deepseek-v4.1-flash-1214:batch,0.034,0.032
+2026-12-24,output price,deepseek/deepseek-v4.1-flash-1214:batch,0.131,0.123
+2026-12-24,input price,deepseek/deepseek-v4.1-flash-1214:tee,0.55,0.21
+2026-12-24,output price,deepseek/deepseek-v4.1-flash-1214:tee,1.4,1.1
+2026-12-24,input price,google/gemma-3-4b-it,0.04,0.05
+2026-12-24,output price,google/gemma-3-4b-it,0.05,0.1
+2026-12-24,input price,juice/juice-1,3.2,4.0
+2026-12-24,output price,juice/juice-1,17.6,22.0
+2026-12-24,input price,meta-llama/llama-3.1-8b-instruct,0.05,0.02
+2026-12-24,output price,meta-llama/llama-3.1-8b-instruct,0.08,0.04
+2026-12-24,input price,moonshotai/kimi-k3.1-pro,1.41,0.3
+2026-12-24,output price,moonshotai/kimi-k3.1-pro,7.087,8.0
+2026-12-24,input price,qwen/qwen3.5-35b-a3b,0.15,0.14
+2026-12-24,input price,tencent/hy4-flash,0.07,0.035
+2026-12-24,output price,tencent/hy4-flash,0.281,0.1405
+2026-12-24,input price,thinkingmachines/inkling-2-mini,0.06,0.0248
+2026-12-24,output price,thinkingmachines/inkling-2-mini,0.24,0.099
+2026-12-24,input price,~deepseek/deepseek-flash-latest,0.3,0.02
+2026-12-24,output price,~deepseek/deepseek-flash-latest,1.2,0.1
+2026-12-24,input price,~deepseek/deepseek-flash-latest:tee,0.55,0.21
+2026-12-24,output price,~deepseek/deepseek-flash-latest:tee,1.4,1.1
+2026-12-24,input price,~deepseek/deepseek-pro-latest,1.32,0.66
+2026-12-24,output price,~deepseek/deepseek-pro-latest,3.96,1.98
+2026-12-24,input price,~moonshotai/kimi-pro-latest,1.41,0.3
+2026-12-24,output price,~moonshotai/kimi-pro-latest,7.087,8.0
