@@ -56,3 +56,20 @@ date,change,model,before,after
 2026-12-25,output price,~deepseek/deepseek-pro-latest,1.98,3.96
 2026-12-25,input price,~moonshotai/kimi-latest:tee,1.85,2.3
 2026-12-25,output price,~moonshotai/kimi-latest:tee,9.5,12.0
+2026-12-26,added,moonshotai/kimi-k3.2-flash,,
+2026-12-26,added,tencent/hy4.1-flash:tee,,
+2026-12-26,input price,deepseek/deepseek-v4.1-flash,0.13,0.05
+2026-12-26,output price,deepseek/deepseek-v4.1-flash,0.59,0.24
+2026-12-26,input price,deepseek/deepseek-v4.1-flash-1017,0.098,0.045
+2026-12-26,output price,deepseek/deepseek-v4.1-flash-1017,0.294,0.25
+2026-12-26,input price,deepseek/deepseek-v4.1-flash-1214,0.013,0.02
+2026-12-26,output price,deepseek/deepseek-v4.1-flash-1214,0.21,0.1
+2026-12-26,input price,deepseek/deepseek-v4.1-flash-1214:batch,0.025,0.026
+2026-12-26,output price,deepseek/deepseek-v4.1-flash-1214:batch,0.15,0.151
+2026-12-26,input price,google/gemma-4-26b-a4b-it,0.075,0.0562
+2026-12-26,output price,google/gemma-4-26b-a4b-it,0.225,0.1688
+2026-12-26,output price,google/gemma-4-31b-it,0.115,0.116
+2026-12-26,input price,qwen/qwen3.5-397b-a17b,0.45,0.5
+2026-12-26,output price,qwen/qwen3.5-397b-a17b,3.0,3.6
+2026-12-26,input price,~deepseek/deepseek-flash-latest,0.013,0.02
+2026-12-26,output price,~deepseek/deepseek-flash-latest,0.21,0.1
