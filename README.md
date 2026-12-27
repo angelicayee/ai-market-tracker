@@ -2,31 +2,48 @@
 
 Every day, a robot records which AI models are on OpenRouter and what they cost.
 
-**Last update:** 2026-12-26  
-**Models listed:** 491  
+**Last update:** 2026-12-27  
+**Models listed:** 496  
 **Free models:** 18
 
 ## Changes in the last update
 
 | Change | Model | Before | After |
 |---|---|---|---|
-| added | moonshotai/kimi-k3.2-flash |  |  |
-| added | tencent/hy4.1-flash:tee |  |  |
-| input price | deepseek/deepseek-v4.1-flash | $0.13 | $0.05 |
-| output price | deepseek/deepseek-v4.1-flash | $0.59 | $0.24 |
-| input price | deepseek/deepseek-v4.1-flash-1017 | $0.098 | $0.045 |
-| output price | deepseek/deepseek-v4.1-flash-1017 | $0.294 | $0.25 |
-| input price | deepseek/deepseek-v4.1-flash-1214 | $0.013 | $0.02 |
-| output price | deepseek/deepseek-v4.1-flash-1214 | $0.21 | $0.1 |
-| input price | deepseek/deepseek-v4.1-flash-1214:batch | $0.025 | $0.026 |
-| output price | deepseek/deepseek-v4.1-flash-1214:batch | $0.15 | $0.151 |
-| input price | google/gemma-4-26b-a4b-it | $0.075 | $0.0562 |
-| output price | google/gemma-4-26b-a4b-it | $0.225 | $0.1688 |
-| output price | google/gemma-4-31b-it | $0.115 | $0.116 |
-| input price | qwen/qwen3.5-397b-a17b | $0.45 | $0.5 |
-| output price | qwen/qwen3.5-397b-a17b | $3 | $3.6 |
-| input price | ~deepseek/deepseek-flash-latest | $0.013 | $0.02 |
-| output price | ~deepseek/deepseek-flash-latest | $0.21 | $0.1 |
+| added | deepseek/deepseek-v3.2:tee |  |  |
+| added | meta/muse-glimmer-1.5:tee |  |  |
+| added | mistralai/mistral-nemo:tee |  |  |
+| added | openai/gpt-oss-120b:tee |  |  |
+| added | qwen/qwen3-30b-a3b-instruct-2507:tee |  |  |
+| added | qwen/qwen3-coder-next:tee |  |  |
+| added | qwen/qwen3-vl-30b-a3b-instruct:tee |  |  |
+| removed | moonshotai/kimi-k3:tee |  |  |
+| removed | ~moonshotai/kimi-latest:tee |  |  |
+| input price | amazon/ergo-1.0:tee | $0.85 | $1.6 |
+| output price | amazon/ergo-1.0:tee | $2.65 | $5.05 |
+| input price | deepseek/deepseek-v4.1-flash-1017 | $0.045 | $0.04 |
+| output price | deepseek/deepseek-v4.1-flash-1017 | $0.25 | $0.3 |
+| input price | deepseek/deepseek-v4.1-flash-1017:tee | $0.21 | $0.3 |
+| output price | deepseek/deepseek-v4.1-flash-1017:tee | $1.1 | $1.2 |
+| input price | deepseek/deepseek-v4.1-flash-1214:batch | $0.026 | $0.02 |
+| output price | deepseek/deepseek-v4.1-flash-1214:batch | $0.151 | $0.115 |
+| output price | google/gemma-3-27b-it | $0.16 | $0.45 |
+| input price | google/gemma-4-31b-it:tee | $0.096 | $0.095 |
+| output price | google/gemma-4-31b-it:tee | $0.296 | $0.29 |
+| input price | meta/muse-glimmer-1.5 | $0.3 | $0.29 |
+| input price | moonshotai/kimi-k3.1-pro:tee | $4 | $2.7 |
+| output price | moonshotai/kimi-k3.1-pro:tee | $20 | $13.5 |
+| input price | qwen/qwen3-30b-a3b-instruct-2507 | $0.1 | $0.09 |
+| input price | qwen/qwen3.8-27b | $0.06 | $0.04 |
+| output price | qwen/qwen3.8-27b | $1.96 | $2.3 |
+| input price | tencent/hy4.1-flash:tee | $0.15 | $0.6 |
+| output price | tencent/hy4.1-flash:tee | $0.6 | $2.4 |
+| input price | z-ai/glm-5.1 | $0.966 | $1.95 |
+| output price | z-ai/glm-5.1 | $3.036 | $6.2 |
+| input price | z-ai/glm-5.1:tee | $1.25 | $1.95 |
+| output price | z-ai/glm-5.1:tee | $4 | $6.2 |
+| input price | ~moonshotai/kimi-pro-latest:tee | $4 | $2.7 |
+| output price | ~moonshotai/kimi-pro-latest:tee | $20 | $13.5 |
 
 ## Most expensive models
 
