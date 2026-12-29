@@ -280,9 +280,9 @@
   "output": 0.2
  },
  "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
-  "input": 0.2,
+  "input": 0.1,
   "name": "Venice: Uncensored",
-  "output": 0.9
+  "output": 0.45
  },
  "cohere/command-a": {
   "input": 2.5,
@@ -400,14 +400,14 @@
   "output": 1.2
  },
  "deepseek/deepseek-v4.1-flash-1214": {
-  "input": 0.02,
+  "input": 0.015,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-  "output": 0.1
+  "output": 0.06
  },
  "deepseek/deepseek-v4.1-flash-1214:batch": {
-  "input": 0.024,
+  "input": 0.038,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-  "output": 0.143
+  "output": 0.135
  },
  "deepseek/deepseek-v4.1-flash-1214:tee": {
   "input": 0.21,
@@ -660,9 +660,9 @@
   "output": 0.117
  },
  "google/gemma-4-31b-it": {
-  "input": 0.085,
+  "input": 0.083,
   "name": "Google: Gemma 4 31B",
-  "output": 0.142
+  "output": 0.139
  },
  "google/gemma-4-31b-it:free": {
   "input": 0.0,
@@ -1700,9 +1700,9 @@
   "output": 0.24
  },
  "qwen/qwen3-235b-a22b-2507": {
-  "input": 0.14,
+  "input": 0.09,
   "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-  "output": 0.8
+  "output": 0.55
  },
  "qwen/qwen3-30b-a3b": {
   "input": 0.12,
@@ -1730,9 +1730,9 @@
   "output": 1.0
  },
  "qwen/qwen3-coder-30b-a3b-instruct": {
-  "input": 0.15,
+  "input": 0.07,
   "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-  "output": 0.6
+  "output": 0.28
  },
  "qwen/qwen3-coder-flash": {
   "input": 0.195,
@@ -2095,9 +2095,9 @@
   "output": 0.24
  },
  "thinkingmachines/inkling-2-small": {
-  "input": 0.15,
+  "input": 0.19,
   "name": "Thinking Machines: Inkling 2 Small",
-  "output": 0.5
+  "output": 1.5
  },
  "thinkingmachines/inkling-2-small:tee": {
   "input": 0.3,
@@ -2330,9 +2330,9 @@
   "output": 10.0
  },
  "~deepseek/deepseek-flash-latest": {
-  "input": 0.02,
+  "input": 0.015,
   "name": "DeepSeek: DeepSeek Flash Latest",
-  "output": 0.1
+  "output": 0.06
  },
  "~deepseek/deepseek-flash-latest:tee": {
   "input": 0.21,
