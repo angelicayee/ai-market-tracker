@@ -35,9 +35,9 @@
   "output": 3.0
  },
  "amazon/ergo-1.0:batch": {
-  "input": 0.5,
+  "input": 0.496,
   "name": "Amazon Ergo (batch)",
-  "output": 1.337
+  "output": 1.451
  },
  "amazon/ergo-1.0:tee": {
   "input": 1.6,
@@ -370,9 +370,9 @@
   "output": 0.6468
  },
  "deepseek/deepseek-v4-pro": {
-  "input": 0.89,
+  "input": 0.9,
   "name": "DeepSeek: DeepSeek V4 Pro 0423",
-  "output": 1.5069
+  "output": 1.7
  },
  "deepseek/deepseek-v4-pro-0813": {
   "input": 1.32,
@@ -400,14 +400,14 @@
   "output": 1.2
  },
  "deepseek/deepseek-v4.1-flash-1214": {
-  "input": 0.015,
+  "input": 0.15,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-  "output": 0.06
+  "output": 0.6
  },
  "deepseek/deepseek-v4.1-flash-1214:batch": {
-  "input": 0.038,
+  "input": 0.05,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-  "output": 0.135
+  "output": 0.15
  },
  "deepseek/deepseek-v4.1-flash-1214:tee": {
   "input": 0.21,
@@ -645,9 +645,9 @@
   "output": 0.1
  },
  "google/gemma-4-26b-a4b-it": {
-  "input": 0.075,
+  "input": 0.0455,
   "name": "Google: Gemma 4 26B A4B ",
-  "output": 0.225
+  "output": 0.221
  },
  "google/gemma-4-26b-a4b-it:free": {
   "input": 0.0,
@@ -660,9 +660,9 @@
   "output": 0.117
  },
  "google/gemma-4-31b-it": {
-  "input": 0.083,
+  "input": 0.061,
   "name": "Google: Gemma 4 31B",
-  "output": 0.139
+  "output": 0.103
  },
  "google/gemma-4-31b-it:free": {
   "input": 0.0,
@@ -2050,9 +2050,9 @@
   "output": 1.2505
  },
  "tencent/hy4-flash": {
-  "input": 0.035,
+  "input": 0.05,
   "name": "Tencent: Hy4 flash",
-  "output": 0.1405
+  "output": 0.2
  },
  "tencent/hy4.1-flash": {
   "input": 0.035,
@@ -2245,14 +2245,14 @@
   "output": 6.2
  },
  "z-ai/glm-5.2": {
-  "input": 0.62,
+  "input": 0.065,
   "name": "Z.ai: GLM 5.2",
-  "output": 2.42
+  "output": 5.2
  },
  "z-ai/glm-5.3": {
-  "input": 0.45,
+  "input": 0.0774,
   "name": "Z.ai: GLM 5.3",
-  "output": 2.0
+  "output": 1.554
  },
  "z-ai/glm-5.3-flash": {
   "input": 0.075,
@@ -2330,9 +2330,9 @@
   "output": 10.0
  },
  "~deepseek/deepseek-flash-latest": {
-  "input": 0.015,
+  "input": 0.15,
   "name": "DeepSeek: DeepSeek Flash Latest",
-  "output": 0.06
+  "output": 0.6
  },
  "~deepseek/deepseek-flash-latest:tee": {
   "input": 0.21,

@@ -2,7 +2,7 @@
 
 Every day, a robot records which AI models are on OpenRouter and what they cost.
 
-**Last update:** 2026-12-29  
+**Last update:** 2026-12-30  
 **Models listed:** 491  
 **Free models:** 18
 
@@ -10,22 +10,26 @@ Every day, a robot records which AI models are on OpenRouter and what they cost.
 
 | Change | Model | Before | After |
 |---|---|---|---|
-| input price | cognitivecomputations/dolphin-mistral-24b-venice-edition | $0.2 | $0.1 |
-| output price | cognitivecomputations/dolphin-mistral-24b-venice-edition | $0.9 | $0.45 |
-| input price | deepseek/deepseek-v4.1-flash-1214 | $0.02 | $0.015 |
-| output price | deepseek/deepseek-v4.1-flash-1214 | $0.1 | $0.06 |
-| input price | deepseek/deepseek-v4.1-flash-1214:batch | $0.024 | $0.038 |
-| output price | deepseek/deepseek-v4.1-flash-1214:batch | $0.143 | $0.135 |
-| input price | google/gemma-4-31b-it | $0.085 | $0.083 |
-| output price | google/gemma-4-31b-it | $0.142 | $0.139 |
-| input price | qwen/qwen3-235b-a22b-2507 | $0.14 | $0.09 |
-| output price | qwen/qwen3-235b-a22b-2507 | $0.8 | $0.55 |
-| input price | qwen/qwen3-coder-30b-a3b-instruct | $0.15 | $0.07 |
-| output price | qwen/qwen3-coder-30b-a3b-instruct | $0.6 | $0.28 |
-| input price | thinkingmachines/inkling-2-small | $0.15 | $0.19 |
-| output price | thinkingmachines/inkling-2-small | $0.5 | $1.5 |
-| input price | ~deepseek/deepseek-flash-latest | $0.02 | $0.015 |
-| output price | ~deepseek/deepseek-flash-latest | $0.1 | $0.06 |
+| input price | amazon/ergo-1.0:batch | $0.5 | $0.496 |
+| output price | amazon/ergo-1.0:batch | $1.337 | $1.451 |
+| input price | deepseek/deepseek-v4-pro | $0.89 | $0.9 |
+| output price | deepseek/deepseek-v4-pro | $1.5069 | $1.7 |
+| input price | deepseek/deepseek-v4.1-flash-1214 | $0.015 | $0.15 |
+| output price | deepseek/deepseek-v4.1-flash-1214 | $0.06 | $0.6 |
+| input price | deepseek/deepseek-v4.1-flash-1214:batch | $0.038 | $0.05 |
+| output price | deepseek/deepseek-v4.1-flash-1214:batch | $0.135 | $0.15 |
+| input price | google/gemma-4-26b-a4b-it | $0.075 | $0.0455 |
+| output price | google/gemma-4-26b-a4b-it | $0.225 | $0.221 |
+| input price | google/gemma-4-31b-it | $0.083 | $0.061 |
+| output price | google/gemma-4-31b-it | $0.139 | $0.103 |
+| input price | tencent/hy4-flash | $0.035 | $0.05 |
+| output price | tencent/hy4-flash | $0.1405 | $0.2 |
+| input price | z-ai/glm-5.2 | $0.62 | $0.065 |
+| output price | z-ai/glm-5.2 | $2.42 | $5.2 |
+| input price | z-ai/glm-5.3 | $0.45 | $0.0774 |
+| output price | z-ai/glm-5.3 | $2 | $1.554 |
+| input price | ~deepseek/deepseek-flash-latest | $0.015 | $0.15 |
+| output price | ~deepseek/deepseek-flash-latest | $0.06 | $0.6 |
 
 ## Most expensive models
 
