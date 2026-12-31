@@ -2,34 +2,31 @@
 
 Every day, a robot records which AI models are on OpenRouter and what they cost.
 
-**Last update:** 2026-12-30  
-**Models listed:** 491  
+**Last update:** 2026-12-31  
+**Models listed:** 488  
 **Free models:** 18
 
 ## Changes in the last update
 
 | Change | Model | Before | After |
 |---|---|---|---|
-| input price | amazon/ergo-1.0:batch | $0.5 | $0.496 |
-| output price | amazon/ergo-1.0:batch | $1.337 | $1.451 |
-| input price | deepseek/deepseek-v4-pro | $0.89 | $0.9 |
-| output price | deepseek/deepseek-v4-pro | $1.5069 | $1.7 |
-| input price | deepseek/deepseek-v4.1-flash-1214 | $0.015 | $0.15 |
-| output price | deepseek/deepseek-v4.1-flash-1214 | $0.06 | $0.6 |
-| input price | deepseek/deepseek-v4.1-flash-1214:batch | $0.038 | $0.05 |
-| output price | deepseek/deepseek-v4.1-flash-1214:batch | $0.135 | $0.15 |
-| input price | google/gemma-4-26b-a4b-it | $0.075 | $0.0455 |
-| output price | google/gemma-4-26b-a4b-it | $0.225 | $0.221 |
-| input price | google/gemma-4-31b-it | $0.083 | $0.061 |
-| output price | google/gemma-4-31b-it | $0.139 | $0.103 |
-| input price | tencent/hy4-flash | $0.035 | $0.05 |
-| output price | tencent/hy4-flash | $0.1405 | $0.2 |
-| input price | z-ai/glm-5.2 | $0.62 | $0.065 |
-| output price | z-ai/glm-5.2 | $2.42 | $5.2 |
-| input price | z-ai/glm-5.3 | $0.45 | $0.0774 |
-| output price | z-ai/glm-5.3 | $2 | $1.554 |
-| input price | ~deepseek/deepseek-flash-latest | $0.015 | $0.15 |
-| output price | ~deepseek/deepseek-flash-latest | $0.06 | $0.6 |
+| removed | microsoft/phi-4 |  |  |
+| removed | mistralai/codestral-2508 |  |  |
+| removed | mistralai/codestral-2508:batch |  |  |
+| input price | amazon/ergo-1.0:batch | $0.496 | $0.468 |
+| output price | amazon/ergo-1.0:batch | $1.451 | $1.403 |
+| input price | deepseek/deepseek-v4-pro | $0.9 | $1.3 |
+| output price | deepseek/deepseek-v4-pro | $1.7 | $2.6 |
+| input price | google/gemma-3-4b-it | $0.05 | $0.04 |
+| output price | google/gemma-3-4b-it | $0.1 | $0.05 |
+| input price | google/gemma-4-31b-it | $0.061 | $0.059 |
+| output price | google/gemma-4-31b-it | $0.103 | $0.098 |
+| input price | qwen/qwen3-30b-a3b-instruct-2507 | $0.09 | $0.1 |
+| output price | qwen/qwen3-30b-a3b-instruct-2507 | $0.3 | $0.32 |
+| input price | qwen/qwen3.8-27b:batch | $0.16 | $0.12 |
+| output price | qwen/qwen3.8-27b:batch | $2 | $1.5 |
+| input price | reflection/beam-1.0-501b-a23b | $0.125 | $0.26 |
+| output price | reflection/beam-1.0-501b-a23b | $0.4 | $1 |
 
 ## Most expensive models
 
