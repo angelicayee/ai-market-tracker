@@ -35,9 +35,9 @@
   "output": 3.0
  },
  "amazon/ergo-1.0:batch": {
-  "input": 0.468,
+  "input": 0.409,
   "name": "Amazon Ergo (batch)",
-  "output": 1.403
+  "output": 1.226
  },
  "amazon/ergo-1.0:tee": {
   "input": 1.6,
@@ -380,9 +380,9 @@
   "output": 3.96
  },
  "deepseek/deepseek-v4.1-flash": {
-  "input": 0.05,
+  "input": 0.13,
   "name": "DeepSeek: DeepSeek V4.1 Flash",
-  "output": 0.24
+  "output": 0.59
  },
  "deepseek/deepseek-v4.1-flash-1017": {
   "input": 0.04,
@@ -515,34 +515,34 @@
   "output": 4.5
  },
  "google/gemini-3.6-flash": {
-  "input": 0.75,
+  "input": 1.5,
   "name": "Google: Gemini 3.6 Flash",
-  "output": 3.75
+  "output": 7.5
  },
  "google/gemini-3.6-flash:batch": {
-  "input": 0.375,
-  "name": "Google: Gemini 3.6 Flash (batch)",
-  "output": 1.875
- },
- "google/gemini-3.7-flash": {
   "input": 0.75,
-  "name": "Google: Gemini 3.7 Flash",
+  "name": "Google: Gemini 3.6 Flash (batch)",
   "output": 3.75
  },
+ "google/gemini-3.7-flash": {
+  "input": 1.5,
+  "name": "Google: Gemini 3.7 Flash",
+  "output": 7.5
+ },
  "google/gemini-3.7-flash:batch": {
-  "input": 0.375,
+  "input": 0.75,
   "name": "Google: Gemini 3.7 Flash (batch)",
-  "output": 1.875
+  "output": 3.75
  },
  "google/gemini-3.8-flash": {
-  "input": 0.825,
+  "input": 1.65,
   "name": "Google: Gemini 3.8 Flash",
-  "output": 4.125
+  "output": 8.25
  },
  "google/gemini-3.8-flash:batch": {
-  "input": 0.375,
+  "input": 0.75,
   "name": "Google: Gemini 3.8 Flash (batch)",
-  "output": 1.875
+  "output": 3.75
  },
  "google/gemini-4-argon": {
   "input": 4.0,
@@ -645,9 +645,9 @@
   "output": 0.05
  },
  "google/gemma-4-26b-a4b-it": {
-  "input": 0.0455,
+  "input": 0.0329,
   "name": "Google: Gemma 4 26B A4B ",
-  "output": 0.221
+  "output": 0.1206
  },
  "google/gemma-4-26b-a4b-it:free": {
   "input": 0.0,
@@ -1555,9 +1555,9 @@
   "output": 0.112
  },
  "openai/gpt-oss-safeguard-20b": {
-  "input": 0.17,
+  "input": 0.07,
   "name": "OpenAI: gpt-oss-safeguard-20b",
-  "output": 0.36
+  "output": 0.2
  },
  "openrouter/auto": {
   "input": null,
@@ -1765,9 +1765,9 @@
   "output": 2.08
  },
  "qwen/qwen3.5-27b": {
-  "input": 0.26,
+  "input": 0.195,
   "name": "Qwen: Qwen3.5-27B",
-  "output": 2.6
+  "output": 1.56
  },
  "qwen/qwen3.5-27b:tee": {
   "input": 0.225,
@@ -1805,7 +1805,7 @@
   "output": 1.8
  },
  "qwen/qwen3.6-27b": {
-  "input": 0.45,
+  "input": 0.32,
   "name": "Qwen: Qwen3.6 27B",
   "output": 3.2
  },
@@ -2289,6 +2289,11 @@
   "name": "Z.ai: GLM 5.4",
   "output": 4.4
  },
+ "z-ai/glm-5.4:tee": {
+  "input": 1.4,
+  "name": "Z.ai: GLM 5.4 (TEE)",
+  "output": 4.4
+ },
  "z-ai/glm-5v-turbo": {
   "input": 1.2,
   "name": "Z.ai: GLM 5V Turbo",
@@ -2435,8 +2440,8 @@
   "output": 0.0
  },
  "~z-ai/glm-latest:tee": {
-  "input": 1.8,
+  "input": 1.4,
   "name": "Z.ai: GLM Latest (TEE)",
-  "output": 5.75
+  "output": 4.4
  }
 }
